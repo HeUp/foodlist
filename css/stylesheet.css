@@ -1,0 +1,49 @@
+body {
+    font-family: Roboto;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient( to left, #459179 , #339bbb );
+    color: #333;
+}
+
+header, footer {
+    background: #222;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+main {
+    text-align: center;
+    color: #efefef;
+    font-size: 20px;
+}
+header {
+    font-size: 30px;
+    font-weight: bold;
+}
+.btn {
+    border-radius: 10px;
+    color: white;
+    transition: .2s linear;
+    background-image: linear-gradient( to right, #c97531 , #bb336c );
+    font-size: 20px;
+}
+.btn:hover {
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #d67d17;
+}
+.inputfield {
+    border-radius: 6px;
+    background-color: #ffffff;
+    border: none;
+    font-size: 20px;
+}
+footer {
+    margin: 0 auto;
+    width: 700px;
+}
+.jsonInvis {
+    display: none;
+}
+.jsonInput {
+    border-radius: 6px;
+}

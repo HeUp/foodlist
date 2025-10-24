@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Список покупок</title>
+ <link rel="stylesheet" href="css/stylesheet.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ <link rel="shortcut icon" href="img/ico.png" type="image/x-icon">
+ <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header>
+        Сайт списка покупок
+    </header>
+    <main class="main">
+        <h3>Привет, это сайт, где ты можешь свободно создавать любой список покупок, <br>
+         который сохраняется в локальном хранилище, чтобы ты ничего не потерял</h3>
+        <div class="counter">
+            Товаров в списке: <span id="itemCounter">0</span>
+        </div>
+        <form>
+            <p><input type="text" placeholder="Введите продукт..." class="inputfield" id="inputfield" required></p>
+            <button type="button" class="btn" id="addbtn">Добавить...</button>
+            <button type="button" class="btn" id="delbtn">Удалить последний...</button><br>
+            <button type="button" class="btn" id="savebtn">Сохранить список в JSON</button>
+            <button type="button" class="btn" id="loadbtn">Загрузить список из JSON</button><br>
+            <button type="button" class="btn" id="clearbtn">Очистить список</button>
+            <button type="button" class="btn" id="fullclearbtn">Очистить все хранилище</button><br>
+            <button type="button" class="btn" id="exportToJSONBtn">Экспортировать в JSON</button>
+            <button type="button" class="btn" id="importFromJSONBtn">Импортировать из JSON</button>
+        </form>
+        <div id="importSection">
+            <textarea id="jsonInput" placeholder="Вставьте JSON-строку сюда..." class="jsonInput jsonInvis"></textarea><br>
+            <button type="button" class="btn jsonInvis" id="confirmImportBtn">Подтвердить импорт</button>
+            <button type="button" class="btn jsonInvis" id="cancelImportBtn">Отменить импорт</button>
+        </div>
+        <div class="shopping">
+            <div id="exportJSONContainer"></div>
+            <h2>Ваш список:</h2>
+            <div id="listcontainer">
+                <p class="mt"></p>
+                <ul type="none">
+                    <li></li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <footer>
+        "Список покупок", 2025. <br>
+        Все права защищены.<br>
+        Автор: Абакумов С.А.
+    </footer>
+</body>
+</html>
